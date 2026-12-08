@@ -97,17 +97,6 @@ for key in ages:
     print(ages[key])
     print("\n")
 
-mypairs = [(1,10),(3,30),(5,50)]
-
-# Normal
-for tup in mypairs:
-    print(tup)
-
-# Tuple un-packing
-for item1,item2 in mypairs:
-    print(item1)
-    print(item2)
-
 i = 1
 while i < 5:
     print('i is: {}'.format(i))
