@@ -1,4 +1,4 @@
-from random import random
+from random import random 
 
 import numpy as np
 my_list = [1, 2, 3, 4, 5]
@@ -55,4 +55,5 @@ print(arr.reshape(5,5,2)) #this will reshape the array into a 5x5x2 array
 print(arr.argmax()) #this will print the index of the maximum value in the array
 print(arr.max()) #this will print the maximum value in the array
 
-print(arr.reshape(1,50))
+print(arr.reshape(1,50))  #this will reshape the array into a 1x50 array
+
